@@ -1,0 +1,25 @@
+{
+  "name": "node-proyecto-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [],
+  "author": "Matias Joel Lema",
+  "license": "ISC",
+  "dependencies": {
+
+    "bcryptjs": "^3.0.3",
+
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "firebase": "^12.6.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
